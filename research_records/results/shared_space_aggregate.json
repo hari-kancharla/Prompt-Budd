@@ -1,0 +1,71 @@
+{
+  "shared_on_target": {
+    "mean": 0.375,
+    "std": 0.30618621784789724,
+    "n": 4
+  },
+  "per_model_on_target": {
+    "mean": 0.5,
+    "std": 0.10206207261596575
+  },
+  "default_on_target": {
+    "mean": 0.09375,
+    "std": 0.0625
+  },
+  "delta_shared_vs_per_model": {
+    "mean": -0.125
+  },
+  "delta_shared_vs_default": {
+    "mean": 0.28125
+  },
+  "results": [
+    {
+      "source_model": "qwen2.5-0.5b",
+      "target_model": "tinyllama-1.1b",
+      "task": "sst2",
+      "seed": 0,
+      "shared_best_acc_on_source": 0.625,
+      "shared_best_acc_on_target": 0.0,
+      "per_model_best_acc_on_target": 0.5,
+      "default_acc_on_target": 0.125,
+      "transfer_delta_shared_vs_per_model": -0.5,
+      "transfer_delta_shared_vs_default": -0.125
+    },
+    {
+      "source_model": "qwen2.5-0.5b",
+      "target_model": "tinyllama-1.1b",
+      "task": "sst2",
+      "seed": 1,
+      "shared_best_acc_on_source": 0.5,
+      "shared_best_acc_on_target": 0.625,
+      "per_model_best_acc_on_target": 0.5,
+      "default_acc_on_target": 0.0,
+      "transfer_delta_shared_vs_per_model": 0.125,
+      "transfer_delta_shared_vs_default": 0.625
+    },
+    {
+      "source_model": "tinyllama-1.1b",
+      "target_model": "qwen2.5-0.5b",
+      "task": "sst2",
+      "seed": 0,
+      "shared_best_acc_on_source": 0.75,
+      "shared_best_acc_on_target": 0.625,
+      "per_model_best_acc_on_target": 0.375,
+      "default_acc_on_target": 0.125,
+      "transfer_delta_shared_vs_per_model": 0.25,
+      "transfer_delta_shared_vs_default": 0.5
+    },
+    {
+      "source_model": "tinyllama-1.1b",
+      "target_model": "qwen2.5-0.5b",
+      "task": "sst2",
+      "seed": 1,
+      "shared_best_acc_on_source": 0.75,
+      "shared_best_acc_on_target": 0.25,
+      "per_model_best_acc_on_target": 0.625,
+      "default_acc_on_target": 0.125,
+      "transfer_delta_shared_vs_per_model": -0.375,
+      "transfer_delta_shared_vs_default": 0.125
+    }
+  ]
+}

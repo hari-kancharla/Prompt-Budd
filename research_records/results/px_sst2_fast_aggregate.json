@@ -1,0 +1,88 @@
+{
+  "lious": {
+    "mean": 0.8566666666666667,
+    "std": 0.045030853620354326,
+    "n": 5
+  },
+  "default": {
+    "mean": 0.8800000000000001,
+    "std": 0.04472135954999579
+  },
+  "random_library": {
+    "mean": 0.76,
+    "std": 0.08944271909999163
+  },
+  "empty": {
+    "mean": 0.7799999999999999,
+    "std": 0.044721359549995836
+  },
+  "random_z": {
+    "mean": 0.82,
+    "std": 0.08366600265340758
+  },
+  "results": [
+    {
+      "seed": 0,
+      "lious": 0.9,
+      "lious_instruction": "Categorize the news story as World, Sports, Business, or Sci/Tech.",
+      "default": 0.9,
+      "random_library": 0.7,
+      "empty": 0.8,
+      "random_z": 0.9
+    },
+    {
+      "seed": 1,
+      "lious": 0.8666666666666667,
+      "lious_instruction": "Complete the following task as instructed.",
+      "default": 0.9,
+      "random_library": 0.8,
+      "empty": 0.7,
+      "random_z": 0.8
+    },
+    {
+      "seed": 2,
+      "lious": 0.7833333333333333,
+      "lious_instruction": "Solve the following math word problem. Show your reasoning and give the final numeric answer.",
+      "default": 0.9,
+      "random_library": 0.7,
+      "empty": 0.8,
+      "random_z": 0.8
+    },
+    {
+      "seed": 3,
+      "lious": 0.85,
+      "lious_instruction": "Determine whether the following review expresses a positive or negative sentiment.",
+      "default": 0.9,
+      "random_library": 0.7,
+      "empty": 0.8,
+      "random_z": 0.9
+    },
+    {
+      "seed": 4,
+      "lious": 0.8833333333333333,
+      "lious_instruction": "Solve the following math word problem. Show your reasoning and give the final numeric answer.",
+      "default": 0.8,
+      "random_library": 0.9,
+      "empty": 0.8,
+      "random_z": 0.7
+    }
+  ],
+  "significance": {
+    "lious_vs_default": {
+      "mean_delta": -0.023333333333333362,
+      "p": 3.0
+    },
+    "lious_vs_random_library": {
+      "mean_delta": 0.09666666666666668,
+      "p": 1.0
+    },
+    "lious_vs_empty": {
+      "mean_delta": 0.07666666666666663,
+      "p": 1.0
+    },
+    "lious_vs_random_z": {
+      "mean_delta": 0.036666666666666646,
+      "p": 3.0
+    }
+  }
+}

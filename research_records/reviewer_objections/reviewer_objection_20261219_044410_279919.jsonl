@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-19T04:44:10.279919+00:00", "kind": "reviewer_objection", "objection": "no uncontaminated synthetic task; gains could reflect instruction-tuning contamination", "raised_by": "independent_reviewer", "severity": "major", "resolution": "", "resolved": false, "response": ""}

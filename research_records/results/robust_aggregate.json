@@ -1,0 +1,66 @@
+{
+  "robust_best": {
+    "mean": 0.0,
+    "std": 0.0,
+    "n": 2
+  },
+  "default_robust": {
+    "mean": 0.0,
+    "std": 0.0
+  },
+  "delta": {
+    "mean": 0.0
+  },
+  "results": [
+    {
+      "seed": 0,
+      "models": [
+        "qwen2.5-0.5b",
+        "tinyllama-1.1b"
+      ],
+      "tasks": [
+        "boolean"
+      ],
+      "robust_best_instruction": "Tell me if the sentiment of this review is positive or negative.",
+      "robust_best_robustness": 0.0,
+      "robust_per_model_accs": {
+        "qwen2.5-0.5b": 0.0,
+        "tinyllama-1.1b": 0.0
+      },
+      "default_accs": {
+        "qwen2.5-0.5b__boolean": 0.0,
+        "tinyllama-1.1b__boolean": 0.0
+      },
+      "default_robust": 0.0,
+      "robustness_delta": 0.0,
+      "n_evals": 10,
+      "max_examples": 6,
+      "n_opt_calls": 15
+    },
+    {
+      "seed": 1,
+      "models": [
+        "qwen2.5-0.5b",
+        "tinyllama-1.1b"
+      ],
+      "tasks": [
+        "boolean"
+      ],
+      "robust_best_instruction": "Answer the math problem below with the final numeric result.",
+      "robust_best_robustness": 0.0,
+      "robust_per_model_accs": {
+        "qwen2.5-0.5b": 0.0,
+        "tinyllama-1.1b": 0.0
+      },
+      "default_accs": {
+        "qwen2.5-0.5b__boolean": 0.0,
+        "tinyllama-1.1b__boolean": 0.0
+      },
+      "default_robust": 0.0,
+      "robustness_delta": 0.0,
+      "n_evals": 10,
+      "max_examples": 6,
+      "n_opt_calls": 15
+    }
+  ]
+}
