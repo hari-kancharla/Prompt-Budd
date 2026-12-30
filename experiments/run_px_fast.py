@@ -111,7 +111,7 @@ def main():
             "lious_vs_{}".format(name): {
                 "mean_delta": float((lious - arr).mean()),
                 "p": float(
-                    scipy_stats.wilcoxon(lious - arr)[0]
+                    scipy_stats.wilcoxon(lious - arr)[1]
                     if len(set(lious - arr)) > 1
                     else scipy_stats.ttest_rel(lious, arr)[1]
                 ),

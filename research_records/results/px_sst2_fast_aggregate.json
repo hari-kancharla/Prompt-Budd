@@ -70,19 +70,19 @@
   "significance": {
     "lious_vs_default": {
       "mean_delta": -0.023333333333333362,
-      "p": 3.0
+      "p": 0.625
     },
     "lious_vs_random_library": {
       "mean_delta": 0.09666666666666668,
-      "p": 1.0
+      "p": 0.125
     },
     "lious_vs_empty": {
       "mean_delta": 0.07666666666666663,
-      "p": 1.0
+      "p": 0.125
     },
     "lious_vs_random_z": {
       "mean_delta": 0.036666666666666646,
-      "p": 3.0
+      "p": 0.625
     }
   }
 }
