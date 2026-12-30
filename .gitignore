@@ -174,3 +174,7 @@ cython_debug/
 .pypirc
 .env
 AI
+
+# Research model weights and datasets (downloaded locally)
+research/models/
+research/data/
